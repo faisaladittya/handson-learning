@@ -4,7 +4,7 @@
 
 # HandsOn — Learn by Doing
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2200&pause=800&color=2F81F7&center=true&vCenter=true&width=700&height=40&lines=Learn+by+doing%2C+step+by+step;8+subjects+%C2%B7+185+lessons;Completely+free+for+everyone;Animated+lessons%2C+labs+%26+exams" alt="Learn by doing, step by step" width="700" height="40">
+<img src="assets/typing.svg" alt="Typing animation" width="700">
 
 <br>
 
