@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://handson-learning.pages.dev/banner.png" alt="HandsOn — Learn by doing, step by step" width="100%">
+<img src="assets/banner-2x1.svg" alt="HandsOn — Learn by doing, step by step" width="100%">
 
 # HandsOn — Learn by Doing
 
