@@ -4,7 +4,7 @@
 
 # HandsOn — Learn by Doing
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Learn+by+doing%2C+step+by+step;8+subjects+%C2%B7+185+lessons+%C2%B7+completely+free;Animated+lessons%2C+labs+and+MCQ+exams" alt="Typing animation: Learn by doing, step by step">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=800&color=2F81F7&center=true&vCenter=true&width=520&height=45&lines=Learn+by+doing%2C+step+by+step;8+subjects+-+185+lessons+-+completely+free;Animated+lessons%2C+labs+and+MCQ+exams" alt="Learn by doing, step by step" width="520" height="45">
 
 <br>
 
@@ -13,6 +13,8 @@
 <img src="https://img.shields.io/badge/Quiz_Questions-1%2C044-8957E5?style=for-the-badge" alt="1,044 quiz questions">
 <img src="https://img.shields.io/badge/Price-Free_Forever-DA3633?style=for-the-badge" alt="Free forever">
 <img src="https://img.shields.io/badge/Works_on-Any_Device-F0883E?style=for-the-badge" alt="Works on any device">
+
+<img src="assets/wave-divider.svg" alt="" width="100%">
 
 <br><br>
 
