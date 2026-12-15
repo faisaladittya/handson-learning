@@ -42,25 +42,43 @@ HandsOn is a **completely free** learning website for students, founded and dire
 | Robotics | 20 | Sensors, motors and how robots think |
 | **Total** | **185** | **1,044 quiz questions across all subjects** |
 
+<details>
+<summary><b>See example chapters & topics inside each subject</b></summary>
+
+<br>
+
+- **Biology** — cells and organelles, human body systems (heart, lungs, brain, digestion), plants and photosynthesis, genetics and heredity, ecosystems
+- **Math** — numbers and algebra, equations, geometry and shapes, trigonometry, graphs and functions, probability and statistics
+- **Physics** — motion and speed, forces and Newton's laws, energy and work, light and sound, electricity and magnetism
+- **Chemistry** — atoms and the periodic table, chemical bonds, acids and bases, reactions, states of matter
+- **ICT** — computer hardware and software, the internet and networks, spreadsheets and documents, digital safety, data and information
+- **Artificial Intelligence** — what AI is, how machines learn from data, neural networks in plain language, AI in daily life, benefits and risks
+- **Programming** — variables and data types, conditions and loops, functions, lists and strings, problem solving with Python
+- **Robotics** — sensors and actuators, motors and movement, robot control, automation, building simple robot logic
+
+</details>
+
 <img src="assets/headings/features.svg" alt="Features" width="100%">
 
+HandsOn is built around one simple loop — **watch it, try it, test yourself**. Every subject combines animated lessons, a practical Lab room and MCQ exams, so students do not just read a topic once and forget it; they see it move, practise it with their own hands, and check what they actually understood.
+
 <img src="assets/headings/animated-lessons.svg" alt="Animated lessons" width="100%">
-Each topic is explained with its own step-by-step animation, worked examples, common mistakes and a deeper-reading section — so the idea is seen, not just read.
+Each of the 185 lessons explains its topic with its own step-by-step animation instead of long walls of text. Key points light up one at a time, worked examples show exactly how an answer is reached, and a "read deeper" section covers the why and how behind the idea, real-life examples, and the common mistakes students make. Lessons end with curiosity hooks and quick questions, so learning feels like exploring — the idea is seen, not just read.
 
 <img src="assets/headings/lab-rooms.svg" alt="Lab rooms" width="100%">
-Hands-on practical activities for every subject, including a periodic table explorer in Chemistry and an in-page **Python runner** in Programming where students run real code in the browser.
+Every subject has its own Lab room with practical activities students can touch and try. In Chemistry, a full 118-element periodic table explorer lets students tap any element to see it glow, hear its name and explore a 3D atom. In Programming, an in-page **Python runner** lets students write and run real code directly in the browser — no installation needed. Biology, Physics, Math, ICT, Artificial Intelligence and Robotics labs turn abstract ideas into experiments, simulations and hands-on tasks.
 
 <img src="assets/headings/mcq-exams.svg" alt="MCQ exams" width="100%">
-Subject-wise tests with timers, instant scores, and a clear explanation for every wrong answer.
+Subject-wise MCQ exams with 1,044 questions in total, a countdown timer for every question, and automatic submission when time runs out. Students get an instant score, and every wrong answer is marked with the correct answer plus a clear explanation of why — so a mistake becomes a lesson instead of just a lost mark. Chapter tests and topic-by-topic practice make it easy to prepare step by step before a real exam.
 
 <img src="assets/headings/formula-bank.svg" alt="Formula Bank" width="100%">
-Math, Physics and Chemistry formulas in one place, each with a tap-to-see worked example.
+All the important Math, Physics and Chemistry formulas collected in one place, organised by subject so students can revise quickly before an exam. Tapping any formula card opens a worked example showing how the formula is actually used, step by step — not just the symbols to memorise. A floating calculator inside Math and Physics lessons helps students try the numbers themselves while they learn.
 
 <img src="assets/headings/any-device.svg" alt="Works on phone, tablet and computer" width="100%">
-Responsive design that works on phone, tablet and computer. Fast, light and free to open.
+HandsOn is designed to work beautifully on any device — phone, tablet or computer. The layout adapts to the screen, animations stay smooth, and pages load fast even on modest connections, because many students learn on whatever device is available at home. Nothing to install: open the link and start learning.
 
 <img src="assets/headings/free-for-everyone.svg" alt="Free for everyone" width="100%">
-No payment, no sign-up needed to start learning. Quality learning should not depend on money.
+Every lesson, lab and exam on HandsOn is completely free — no payment, no subscription and no sign-up needed to start learning. The content is original, written and illustrated for students, and open to everyone everywhere. Quality learning should not depend on money, so HandsOn will always be free to use.
 
 <img src="assets/headings/why-i-built-it.svg" alt="Why I built it" width="100%">
 
