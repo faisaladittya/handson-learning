@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="70" viewBox="0 0 800 70">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#2F81F7"/><stop offset=".5" stop-color="#A371F7"/><stop offset="1" stop-color="#3FB950"/></linearGradient>
+<filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="27" font-weight="700" fill="url(#g)" filter="url(#glow)" text-anchor="middle">
+<text x="400" y="42" opacity="0">Learn by doing, step by step<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.04;.22;.27;1" dur="12s" repeatCount="indefinite"/></text>
+<text x="400" y="42" opacity="0">8 subjects · 185 lessons<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.27;.31;.47;.52;1" dur="12s" repeatCount="indefinite"/></text>
+<text x="400" y="42" opacity="0">Completely free for everyone<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.52;.56;.72;.77;1" dur="12s" repeatCount="indefinite"/></text>
+<text x="400" y="42" opacity="0">Animated lessons, labs &amp; exams<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.77;.81;.96;1" dur="12s" repeatCount="indefinite"/></text>
+</g>
+<rect x="200" y="56" height="3" rx="2" fill="url(#g)"><animate attributeName="width" values="0;400;0" dur="3s" repeatCount="indefinite"/></rect>
+</svg>
