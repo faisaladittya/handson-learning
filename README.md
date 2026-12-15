@@ -12,7 +12,7 @@
 <img src="https://img.shields.io/badge/Lessons-185-238636?style=for-the-badge" alt="185 lessons">
 <img src="https://img.shields.io/badge/Quiz_Questions-1%2C044-8957E5?style=for-the-badge" alt="1,044 quiz questions">
 <img src="https://img.shields.io/badge/Price-Free_Forever-DA3633?style=for-the-badge" alt="Free forever">
-<img src="https://img.shields.io/badge/Mobile-First-F0883E?style=for-the-badge" alt="Mobile first">
+<img src="https://img.shields.io/badge/Works_on-Any_Device-F0883E?style=for-the-badge" alt="Works on any device">
 
 <br><br>
 
@@ -54,19 +54,19 @@ Subject-wise tests with timers, instant scores, and a clear explanation for ever
 ### Formula Bank
 Math, Physics and Chemistry formulas in one place, each with a tap-to-see worked example.
 
-### Built for phones
-Mobile-first design, because that is where most students actually study. Fast, light and free to open.
+### Works on phone, tablet and computer
+Responsive design that works on phone, tablet and computer. Fast, light and free to open.
 
 ### Free for everyone
 No payment, no sign-up needed to start learning. Quality learning should not depend on money.
 
 ## Why I built it
 
-Many students struggle because lessons are only text. HandsOn makes each idea visible: watch it move, try it in the Lab, then check yourself with questions. The goal is simple — a student with only a phone should still be able to learn well.
+Many students struggle because lessons are only text. HandsOn makes each idea visible: watch it move, try it in the Lab, then check yourself with questions. The goal is simple — every student should be able to learn well on whatever device they have.
 
 ## Technology
 
-- HTML, CSS and JavaScript (mobile-first web app)
+- HTML, CSS and JavaScript (responsive web app, works on any device)
 - Hosted free on Cloudflare Pages
 - Custom illustrations, icons and animations — original content throughout
 
