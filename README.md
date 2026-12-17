@@ -84,6 +84,10 @@ Every lesson, lab and exam on HandsOn is completely free — no payment, no subs
 
 Many students struggle because lessons are only text. HandsOn makes each idea visible: watch it move, try it in the Lab, then check yourself with questions. The goal is simple — every student should be able to learn well on whatever device they have.
 
+## Roadmap
+
+HandsOn is still growing. See the [project roadmap](ROADMAP.md) for what is done, what is being improved, and what comes next.
+
 <img src="assets/headings/technology.svg" alt="Technology" width="100%">
 
 - HTML, CSS and JavaScript (responsive web app, works on any device)
